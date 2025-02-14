@@ -1,0 +1,48 @@
+{
+    "name": "nikhilakhiyaniya/laravel-money-ledger",
+    "description": "Integer minor-unit Money value object and double-entry ledger engine for Laravel.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "laravel",
+        "fintech",
+        "money",
+        "ledger",
+        "double-entry",
+        "accounting"
+    ],
+    "authors": [
+        {
+            "name": "Nikhil Akhiyaniya",
+            "email": "nikhilakhiyaniya@gmail.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "NikhilAkhiyaniya\\MoneyLedger\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "NikhilAkhiyaniya\\MoneyLedger\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "NikhilAkhiyaniya\\MoneyLedger\\MoneyLedgerServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
